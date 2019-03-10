@@ -9,3 +9,7 @@ int[] numeros = new int[10];
 ```java 
 Aluno[] alunos = new Aluno[10];
 ```
+
+## Declaração e Inicialização
+Um array pode ser declarado e iniciado de várias formas como abaixo:
+
