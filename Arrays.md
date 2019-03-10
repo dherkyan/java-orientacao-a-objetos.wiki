@@ -42,3 +42,8 @@ for(int i : numeros){
     System.out.println("Número: "+i);
 }
 ```
+## Acessando elementos do array
+```java
+int[] nums = {4,6,8};
+System.out.println( nums[0]);
+```
