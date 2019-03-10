@@ -51,3 +51,6 @@ System.out.println( nums[0]);
 nums[0] = 20;   
 System.out.println( nums[0]);
 ```
+**Primeira posição**
+
+_Arrays começam da posição 0(zero)._
