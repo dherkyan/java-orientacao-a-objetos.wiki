@@ -65,3 +65,9 @@ System.out.println( nums[5]);
 Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: 5
 ```
 
+## Arrays multidimensional
+Arrays podem ter mais de uma dimensão. Na pratica quer dizer que podemos criar arrays de arrays .
+
+```java
+int[][] nums = new int[2][2];
+```java
