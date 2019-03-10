@@ -22,3 +22,12 @@ String[] str2 = new String[3];
 ```java
 String str3[] = new String[3];
 ```
+
+## Iterações
+
+```java
+int[] numeros = {1,2,3};
+for(int i = 0;i < numeros.length; i++){
+    System.out.println("Número: "+i);
+}
+```
