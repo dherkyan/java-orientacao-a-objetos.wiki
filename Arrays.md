@@ -70,4 +70,4 @@ Arrays podem ter mais de uma dimensão. Na pratica quer dizer que podemos criar 
 
 ```java
 int[][] nums = new int[2][2];
-```java
+```
