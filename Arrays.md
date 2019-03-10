@@ -23,7 +23,10 @@ String[] str2 = new String[3];
 String str3[] = new String[3];
 ```
 
-## Iterações
+**Arrays não mudam de tamanho**
+_Depois de criado um array não pode mudar de tamanho. Se foi criado com 10 posições, só podemos armazenar 10 elementos._
+
+## Percorrendo um array
 Podemos iterar os arrays passando por cada um dos elementos.
 
 ```java
