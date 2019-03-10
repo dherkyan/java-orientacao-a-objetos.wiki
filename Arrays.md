@@ -24,6 +24,7 @@ String str3[] = new String[3];
 ```
 
 **Arrays não mudam de tamanho**
+
 _Depois de criado um array não pode mudar de tamanho. Se foi criado com 10 posições, só podemos armazenar 10 elementos._
 
 ## Percorrendo um array
