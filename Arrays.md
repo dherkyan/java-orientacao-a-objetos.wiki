@@ -16,3 +16,7 @@ Um array pode ser declarado e iniciado de várias formas como abaixo:
 ```java
 String[] str1 = {"foo","bar"};
 ```
+```java
+String[] str2 = new String[3];
+```
+
