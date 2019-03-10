@@ -24,6 +24,7 @@ String str3[] = new String[3];
 ```
 
 ## Iterações
+Podemos iterar os arrays passando por cada um dos elementos.
 
 ```java
 int[] numeros = {1,2,3};
