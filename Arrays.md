@@ -6,4 +6,4 @@ Há momentos em que precisamos armazenar uma lista de informações do mesmo tip
 int[] numeros = new int[10];
 ```
 
-`Aluno[] alunos = new Aluno[10];`
+`java Aluno[] alunos = new Aluno[10];`
