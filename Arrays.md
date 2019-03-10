@@ -32,3 +32,9 @@ for(int i = 0;i < numeros.length; i++){
     System.out.println("Número: "+i);
 }
 ```
+Também podemos utilizar o for aprimorado em arrays.
+```java
+for(int i : numeros){
+    System.out.println("Número: "+i);
+}
+```
