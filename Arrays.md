@@ -47,4 +47,7 @@ Podemos acessar os elementos do array informando o índice que queremos. Assim p
 ```java
 int[] nums = {4,6,8};
 System.out.println( nums[0]);
+
+nums[0] = 20;   
+System.out.println( nums[0]);
 ```
