@@ -43,6 +43,7 @@ for(int i : numeros){
 }
 ```
 ## Acessando elementos do array
+Podemos acessar os elementos do array informando o índice que queremos. Assim podemos tanto acessar o valor daquela posição quanto alterar seu valor.
 ```java
 int[] nums = {4,6,8};
 System.out.println( nums[0]);
