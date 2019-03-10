@@ -19,4 +19,6 @@ String[] str1 = {"foo","bar"};
 ```java
 String[] str2 = new String[3];
 ```
-
+```java
+String str3[] = new String[3];
+```
