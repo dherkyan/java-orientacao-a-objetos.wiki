@@ -60,5 +60,6 @@ Quando acessamos índices de arrays podemos ter alguma exceção, como **java.la
 int[] nums = {4,6,8};
 System.out.println( nums[5]);
 
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: 5
 ```
 
