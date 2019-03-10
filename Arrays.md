@@ -53,3 +53,12 @@ System.out.println( nums[0]);
 ```
 **Primeira posição**
 _Arrays começam da posição 0(zero)._
+
+## Exceções
+Quando acessamos índices de arrays podemos ter alguma exceção, como **java.lang.ArrayIndexOutOfBoundsException**, que ocorre quando acessamos um índice que não existe no array.
+```java
+int[] nums = {4,6,8};
+System.out.println( nums[5]);
+
+```
+
