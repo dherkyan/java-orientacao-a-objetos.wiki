@@ -13,3 +13,6 @@ Aluno[] alunos = new Aluno[10];
 ## Declaração e Inicialização
 Um array pode ser declarado e iniciado de várias formas como abaixo:
 
+```java
+String[] str1 = {"foo","bar"};
+```
