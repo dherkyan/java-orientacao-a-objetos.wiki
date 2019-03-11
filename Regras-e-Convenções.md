@@ -6,10 +6,9 @@ Nomes de classes
 1. Cada palavra que forma o nome da classe deve começar com letra maiúscula.
 
 ```java
-class Pessoa{
-}
+class Pessoa{}
 
-class PessoaJuridica{
-}
+class PessoaJuridica{}
 
+class _Colunas{}
 ```
