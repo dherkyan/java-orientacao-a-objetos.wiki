@@ -59,6 +59,8 @@ Resumidamente temos as seguintes regras e convenções:
 1. Pode ser uma sequencia ilimitada de letras e dígitos(unicode).
 1. Pode começar com letra, `$` ou `_`. Mesmo sendo permitido, por convenção `$` ou `_` não são utilizados no inicio de nomes, salvo nos casos de geração automática de códigos.
 1. Quando o nome tiver apenas uma palavra todas devem ser minusculas. Se tiver mais de uma palavra as subsequentes devem ter a primeira letra em maiúscula.
+1. Se a variável representa um valor constante todas as letras devem ser maiúsculas, se formada por mais de uma palavra
+devem ser separadas por `_`.
 1. Siglas podem ser utilizas por serem de conhecimento mais abrangente como: CPF, CEP...
 1. Por questões de bom senso evite abreviações como: nm(nome), vl(valor).
 1. Não pode ser uma palavra reservada da linguagem.
