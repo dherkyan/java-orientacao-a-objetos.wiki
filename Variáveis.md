@@ -56,10 +56,10 @@ Assim como qualquer outra linguagem de programação java também define regras 
 
 Resumidamente temos as seguintes regras e convenções:
 
-Pode ser uma sequencia ilimitada de letras e dígitos(unicode).
-Pode começar com letra, $ ou _ 
+1. Pode ser uma sequencia ilimitada de letras e dígitos(unicode).
+1. Pode começar com letra, $ ou _ 
 
-Não pode ser uma palavra reservada da linguagem.
-Não é permitido espaço em branco.
+1. Não pode ser uma palavra reservada da linguagem.
+1. Não é permitido espaço em branco.
 
 
