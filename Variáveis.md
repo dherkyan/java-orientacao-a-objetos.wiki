@@ -50,4 +50,16 @@ class Parametro{
 }
 ```
 
+Regras e Convenções para nomes de variáveis
+
+Assim como qualquer outra linguagem de programação java também define regras e convenções para nomear variáveis.
+
+Resumidamente temos as seguintes regras e convenções:
+
+Pode ser uma sequencia ilimitada de letras e dígitos(unicode).
+Pode começar com letra, $ ou _ 
+
+Não pode ser uma palavra reservada da linguagem.
+Não é permitido espaço em branco.
+
 
