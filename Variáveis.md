@@ -58,7 +58,8 @@ Resumidamente temos as seguintes regras e convenções:
 
 1. Pode ser uma sequencia ilimitada de letras e dígitos(unicode).
 1. Pode começar com letra, `$` ou `_`. Mesmo sendo permitido, por convenção `$` ou `_` não são utilizados no inicio de nomes, salvo nos casos de geração automática de códigos.
-
+1. Siglas podem ser utilizas por serem de conhecimento mais abrangente como: CPF, CEP...
+1. Por questões de bom senso evite abreviações como: nm(nome), vl(valor).
 1. Não pode ser uma palavra reservada da linguagem.
 1. Não é permitido espaço em branco.
 
