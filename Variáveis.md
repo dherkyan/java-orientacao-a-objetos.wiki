@@ -61,7 +61,18 @@ Resumidamente temos as seguintes regras e convenções:
 * Quando o nome tiver apenas uma palavra todas devem ser minusculas. Se tiver mais de uma palavra as subsequentes devem ter a primeira letra em maiúscula.
 * Se a variável representa um valor constante todas as letras devem ser maiúsculas, se formada por mais de uma palavra
 devem ser separadas por `_`.
-* Siglas podem ser utilizas por serem de conhecimento mais abrangente como: CPF, CEP...
+
+```java
+static final float PI= 3.14f ; 
+static final float TEMPERATURA_MINIMA = 0.0f ;
+```
+
+* Siglas podem ser utilizas por serem de conhecimento mais abrangente como: 
+```java 
+String CPF;
+String CEP;
+```
+
 * Por questões de bom senso evite abreviações como:  
 ```java 
 String nm // nome;
