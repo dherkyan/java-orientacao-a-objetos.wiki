@@ -7,7 +7,7 @@ Java define os seguinte tipo de variáveis:
 1. Variáveis locais
 1. Parâmetros
 
-**Variáveis de instância**
+**Variável de instância**
 
 São os campos declarados na classe, que não são `static`. Os valores desses campos são exclusivos de cada instância da classe.
 
@@ -17,7 +17,7 @@ class VariaveisDeInstancia{
 }
 ```
 
-**Variáveis de classe**
+**Variável de classe**
 
 São os campos declarados como `static`. Para este tipo de variável existe apenas uma cópia, mesmo que tenha várias instâncias da classe.
 
@@ -26,4 +26,16 @@ class VariaveisDeClasse{
    public static String nome;
 }
 ```
+
+**Variável de local**
+São variáveis declaradas dentro de métodos, não há uma palavra que determine se uma variável é local. variável local não é acessível de fora do método.
+
+```java
+class VariaveisLocal{
+   void exibirMensagem(){
+      String msg = "Java Java";
+   }
+}
+```
+
 
