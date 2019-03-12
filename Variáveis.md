@@ -65,5 +65,6 @@ devem ser separadas por `_`.
 1. Por questões de bom senso evite abreviações como: nm(nome), vl(valor).
 1. Não pode ser uma palavra reservada da linguagem.
 1. Não é permitido espaço em branco.
+`String media ponderada;`
 
 
