@@ -62,10 +62,20 @@ Resumidamente temos as seguintes regras e convenções:
 1. Se a variável representa um valor constante todas as letras devem ser maiúsculas, se formada por mais de uma palavra
 devem ser separadas por `_`.
 1. Siglas podem ser utilizas por serem de conhecimento mais abrangente como: CPF, CEP...
-1. Por questões de bom senso evite abreviações como:  `String nm // nome;`, `String vl // valor;`
-1. Não pode ser uma palavra reservada da linguagem. `String switch;`
+1. Por questões de bom senso evite abreviações como:  
+```java 
+String nm // nome;
+String vl // valor;
+```
+
+1. Não pode ser uma palavra reservada da linguagem. 
+```java 
+String switch;
+```
+
 1. Não é permitido espaço em branco.
 ```java
-String media ponderada;```
+String media ponderada;
+```
 
 
