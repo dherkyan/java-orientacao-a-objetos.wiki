@@ -57,13 +57,24 @@ Assim como qualquer outra linguagem de programação java também define regras 
 Resumidamente temos as seguintes regras e convenções:
 
 * Pode ser uma sequencia ilimitada de letras e dígitos(unicode).
+```java
+float total; 
+float mediaPonderada;
+String nome;
+int VERSAO2;
+```
 * Pode começar com letra, `$` ou `_`. Mesmo sendo permitido, por convenção `$` ou `_` não são utilizados no inicio de nomes, salvo nos casos de geração automática de códigos.
 * Quando o nome tiver apenas uma palavra todas devem ser minusculas. Se tiver mais de uma palavra as subsequentes devem ter a primeira letra em maiúscula.
+```java
+float total; 
+float mediaPonderada;
+```
+
 * Se a variável representa um valor constante todas as letras devem ser maiúsculas, se formada por mais de uma palavra
 devem ser separadas por `_`.
 
 ```java
-static final float PI= 3.14f ; 
+static final float PI = 3.14f ; 
 static final float TEMPERATURA_MINIMA = 0.0f ;
 ```
 
