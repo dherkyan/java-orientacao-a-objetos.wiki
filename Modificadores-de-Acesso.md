@@ -8,6 +8,8 @@ private
 ```
 ## **protected**
 
+Com o modificador protected somente classes do mesmo pacote ou classes que herdam dela podem ter acesso aos membros com este modificador.
+
 ```java
 protected
 ```
