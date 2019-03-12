@@ -65,6 +65,7 @@ devem ser separadas por `_`.
 1. Por questões de bom senso evite abreviações como:  `String nm // nome;`, `String vl // valor;`
 1. Não pode ser uma palavra reservada da linguagem. `String switch;`
 1. Não é permitido espaço em branco.
-`String media ponderada;`
+```java
+String media ponderada;```
 
 
