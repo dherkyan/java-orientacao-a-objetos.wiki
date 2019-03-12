@@ -28,12 +28,24 @@ class VariaveisDeClasse{
 ```
 
 **Variável de local**
+
 São variáveis declaradas dentro de métodos, não há uma palavra que determine se uma variável é local. variável local não é acessível de fora do método.
 
 ```java
 class VariaveisLocal{
    void exibirMensagem(){
       String msg = "Java Java";
+   }
+}
+```
+
+**Parâmetros**
+
+São argumentos passados para métodos, construtores
+
+```java
+class Parametro{
+   void somar(int x, int y){
    }
 }
 ```
