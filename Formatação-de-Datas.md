@@ -3,7 +3,7 @@ Formatação de Datas
 
 | Parttern| Descrição| Exemplo|
 | --- | --- | --- |
-| y | ano | 2019 |
+| y, y | ano | 2019 |
 | M, MM, MMM, MMMM | Mês do ano | 2, 4, 5 ... |
 | E | Dia da semana | Segunda, Terça ... |
 | D | Dia do ano| 151 no ano |
