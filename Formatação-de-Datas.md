@@ -12,5 +12,5 @@ Formatação de Datas
 | W | Semana do mês| 3º semana do mês |
 | H | Horas| 0-23 |
 | h | Horas| 1-12 |
-| m | Minutos| 0-59 |
-| s | Segundos| 0-59 |
+| m, mm | Minutos| 0-59 |
+| s, ss | Segundos| 0-59 |
